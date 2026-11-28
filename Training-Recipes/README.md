@@ -8,12 +8,12 @@ Training-Recipes 收录昇腾 NPU 上的模型训练实践。当前，`preview/`
 
 ## 参与贡献
 
-- [训练预览镜像使用与构建指南模板](preview/template/README.template.md)
+- [训练预览镜像使用与构建指南模板](preview/template/README.md)
 - [训练预览镜像 Dockerfile 模板](preview/template/Dockerfile)
 
 新增模型前，先用 Hugging Face 权重仓 `发布方/模型名` 中的 `模型名` 在 `preview/` 下查找已有目录。需要新建目录时，沿用该模型名的大小写和标点，例如 `preview/DeepSeek-V4.1-Flash/`。
 
-将 `preview/template/README.template.md` 复制到模型目录，填写模型的实际镜像信息后，将副本重命名为 `README.md`。用于构建发布镜像的 Dockerfile 和所需构建文件一并归档到该目录。
+将 `preview/template/README.md` 复制到模型目录，填写模型的实际镜像信息和已验证的命令。用于构建发布镜像的 Dockerfile 和所需构建文件一并归档到该目录。
 
 ## 预览声明
 
